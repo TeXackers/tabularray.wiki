@@ -1,8 +1,71 @@
-# 2021-12-01: Version 2021P
-# 2021-10-01: Version 2021O
+# 2021-12-01: Version 2021Q
+  - fix missing last row (#114)
+  - use \thetable in caption-lot template (#126)
+  - add missing \therownum, \thecolnum, \therowcount, \thecolcount (#129)
+# 2021-10-01: Version 2021P
+  - fix lost lines in some long tables in PDF readers (#88)
+  - add counter library for manipulate LaTeX counters (#89)
+  - add mode option for cells/columns/rows (#45)
+  - allow to modify fg settings (#62)
+  - allow to modify cmd settings (#57)
+  - define +array, +cases, +pmatrix, etc with amsmath library (#87)
+  - use \tablename in caption-tag templates (#103)
+  - fix an error caused by verb option (#112)
+  - update endpos and expand options in the manual (#92, #110)
 # 2021-09-01: Version 2021N
+  - add crossing and trimming options for hlines and vlines (#55)
+  - add trim options for \cmidrule command (#41)
+  - add vertical spaces below and above booktabs rules (#79)
+  - add \morecmidrules, \specialrule and \addlinespace for booktabs
+  - add varwidth library for using enumerate inside cell text (#36)
+  - add simple template for caption and capcont (#70)
+  - fix bug in including \linewidth graphics in X columns (#80)
+  - fix disappeared borders around colored cells in Adobe Acrobat (#76)
+  - fix wrong span widths with hspan=minimal option (#71)
+  - change pdfborder setting only inside tblr environment (#33)
+  - fix bug with tabularray and shortverb | (#58)
+  - fix bug with extra space at the end of a multiline cell (#48)
+  - remove \par tokens at the beginning and at the end of cell text (#32)
+  - fix blank page in long tables when using \newpage command (#39)
+  - fix blank page after \section starts at the top of a page (#42)
 # 2021-08-01: Version 2021M
+  - expand every occurrence of the specified macro once (#18, #23)
+  - provide some table commands (T-F-S/csvsimple#12)
+  - use X, Y, Z for the last three childs in child selectors (#24)
+  - support \verb command via verb option (#13)
+  - implement s column for siunitx library
+  - fix empty table pages with only one row (#38)
+  - implement \\*, \nopagebreak and \pagebreak (#30)
+  - define empty template for every elements
+  - implement \caption[]{text} and \caption*{text} (#25)
+  - implement floatable tall tables (#26)
 # 2021-07-01: Version 2021L
+  - Add full support for long tables with longtblr environment
+  - Add templates for caption and continuation text and table footnotes
+  - Add templates firsthead, middlehead, lasthead, firstfoot, middlefoot, lastfoot (#12)
+  - Add \DefTblrTemplate, \SetTblrTemplate, \UseTblrTemplate and \ExpTblrTemplate
+  - Add \SetTblrStyle for setting color, font, alignment, parindent and hangindent
+  - Add \NewTblrTheme command for defining new themes for long tables
+  - Replace \SetTblrDefault with \SetTblrInner for setting inner specifications
+  - Add \SetTblrOuter command for setting outer specifications
+  - Add \NewTblrEnviron command for defining new tblr environments
+  - Add \UseTblrLibrary command and booktabs, diagbox, siunitx libraries
+  - Provide \leftsep, \rightsep, \abovesep and \belowsep for cell text
+  - Add options for distributing span sizes evenly to columns or rows (#3)
+  - Keep row height and column widths even if all cells in them are spanned (#15)
+  - Fix font option for multiline cells (#17)
+  - Add preto/appto/cmd options for cells/rows/columns (#18)
+  - Fix problem with \relax after \\ or \hline (#20)
+  - Update the manual and add three chapters
 # 2021-06-05: Version 2021K
+  - Make it run much faster by using less property lists
+  - Fix child selectors with more than nine childs
+  - Allow to change rulesep
+  - Add fg and font options
+  - Include old version as tabularray-2021.sty
 # 2021-05-25: Version 2021J
+  - Compatible with TeX Live 2020
+  - Document `\SetTblrTracing` command
+  - Avoid "need 0.0pt more!" warnings
 # 2021-05-13: Version 2021H
+  - First public release
