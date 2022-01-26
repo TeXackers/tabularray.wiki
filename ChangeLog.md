@@ -1,11 +1,11 @@
 # 2021-12-01: Version 2021Q
   - fix missing last row (#114)
-  - use `\thetable` in caption-lot template (#126)
+  - use `\thetable` in `caption-lot` template (#126)
   - add missing `\therownum`, `\thecolnum`, `\therowcount`, `\thecolcount` (#129)
 # 2021-10-01: Version 2021P
   - fix lost lines in some long tables in PDF readers (#88)
   - add `counter` library for manipulate LaTeX counters (#89)
-  - add mode option for cells/columns/rows (#45)
+  - add `mode` option for cells/columns/rows (#45)
   - allow to modify `fg` settings (#62)
   - allow to modify `cmd` settings (#57)
   - define `+array`, `+cases`, `+pmatrix`, etc with `amsmath` library (#87)
