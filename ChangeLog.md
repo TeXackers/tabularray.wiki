@@ -1,5 +1,4 @@
 # 2022-03-01: Version 2022A
-  - add `longtabs` and `talltabs` environments in `booktabs` library (#170)
   - make justifying the default in table cells (#69)
   - make justifying the default in table head/foot (#174)
   - restore paragraph parameters in table head/foot (#181)
@@ -8,6 +7,7 @@
   - fix vlines that cross double hlines caused by span cells (#141) 
   - don't add `headsep`/`footsep` if table head/foot is empty (#86)
   - normalize `\NewSomeThing` and `\DefSomeThing` commands (#115)
+  - add `longtabs` and `talltabs` environments in `booktabs` library (#170)
   - add an optional argument to `odd` and `even` selectors (#105)
   - add new interfaces `hborder` and `vborder` (#183)
   - add `pagebreak=yes/no/auto` options to `hborder` (#165)
