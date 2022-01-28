@@ -16,7 +16,7 @@
   - remove `\multicolumn` and `\multirow` commands (#28)
   - allow to rollback to version 2021 by `\usepackage{tabularray}[=v2021]` (#28)
   - update change log on wiki page of the project (#95)
-  - rename `README` as `README.text` and add `CONTRIBUTING.txt` (#178)
+  - rename `README` as `README.txt` and add `CONTRIBUTING.txt` (#178)
 # 2021-12-01: Version 2021Q
   - fix missing last row (#114)
   - use `\thetable` in `caption-lot` template (#126)
