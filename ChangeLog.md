@@ -8,7 +8,7 @@
   - don't add `headsep`/`footsep` if table head/foot is empty (#86)
   - normalize `\NewSomeThing` and `\DefSomeThing` commands (#115)
   - add `longtabs` and `talltabs` environments in `booktabs` library (#170)
-  - add `stretch=-1` for removing vertical space around lists (#99)
+  - add `stretch=-1` option for removing vertical space around lists (#99)
   - add an optional argument to `odd` and `even` selectors (#105)
   - add new interfaces `hborder` and `vborder` (#183)
   - add `pagebreak=yes/no/auto` options to `hborder` (#165)
