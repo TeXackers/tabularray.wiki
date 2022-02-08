@@ -1,6 +1,6 @@
 LaTeX tables are implemented using TeX commands such as `\halign`, `\noalign`, `\span`, and `\omit`. In order to implement new features, many macro packages have modified the inner table commands inside LaTeX. This makes package code complicated, difficult to maintain, and often conflicts with each other.
 
-At present, the LaTeX3 programming layer is basically mature. This tabularray package will discard the old `\halign` commands and directly use LaTeX3 functions to parse the table, and then typeset the entire table. Under the premise of being compatible with the basic syntax of LaTeX2 tables, this macro package will completely separate the contents and styles of the table, and the styles of the table can be completely set in keyval way.
+At present, the LaTeX3 programming layer is basically mature. This `tabularray` package will discard the old `\halign` commands and directly use LaTeX3 functions to parse the table, and then typeset the entire table. Under the premise of being compatible with the basic syntax of LaTeX2 tables, this macro package will completely separate the contents and styles of the table, and the styles of the table can be completely set in keyval way.
 
 ---
 
@@ -12,4 +12,4 @@ At present, the LaTeX3 programming layer is basically mature. This tabularray pa
 
 ---
 
-非常感谢耿楠老师提供和更新这个宏包的中文文档，在这里可以下载到宏包的[中文文档](https://gitee.com/nwafu_nan/tabularray-doc-zh-cn/releases)。
+非常感谢耿楠老师提供和更新这个宏包的中文文档，你可以到[这里](https://gitee.com/nwafu_nan/tabularray-doc-zh-cn/releases)下载中文文档。
