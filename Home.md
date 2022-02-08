@@ -9,3 +9,7 @@ At present, the LaTeX3 programming layer is basically mature. This tabularray pa
 实际上，LaTeX 的表格都是使用 `\halign`，`\noalign`，`\span`，`\omit` 等 TeX 命令实现的。各个宏包为实现新的功能，就得修改 LaTeX 内部的表格命令。这就导致宏包代码复杂，难以维护，且经常互相冲突。
 
 目前 LaTeX3 编程框架已经基本成熟，这个 `tabularray` 宏包将抛弃旧有的 `\halign` 等命令，直接用 LaTeX3 函数解析表格内容和格式，然后排版出整个表格。这个宏包在兼容 LaTeX2 表格基本语法的前提下，将实现表格的内容与格式的彻底分离，可以用 keyval 方式完全设定表格的样式。
+
+---
+
+非常感谢耿楠老师提供和更新这个宏包的中文文档，在这里可以下载这个宏包的[中文文档](https://gitee.com/nwafu_nan/tabularray-doc-zh-cn/releases)。
