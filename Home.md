@@ -12,4 +12,4 @@ At present, the LaTeX3 programming layer is basically mature. This tabularray pa
 
 ---
 
-非常感谢耿楠老师提供和更新这个宏包的中文文档，在这里可以下载这个宏包的[中文文档](https://gitee.com/nwafu_nan/tabularray-doc-zh-cn/releases)。
+非常感谢耿楠老师提供和更新这个宏包的中文文档，在这里可以下载到宏包的[中文文档](https://gitee.com/nwafu_nan/tabularray-doc-zh-cn/releases)。
