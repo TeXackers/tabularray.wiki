@@ -4,6 +4,7 @@
   - restore paragraph parameters in table head/foot (#181)
   - fix multiline nonnumeric cells in `siunitx`'s `S` columns (#90)
   - fix wrong cell widths when using `font=\boldmath` option (#137)
+  - fix `@` expression in math mode (#138)
   - fix vlines that cross double hlines caused by span cells (#141)
   - fix wrong counters in math mode for `counter` library (#154)
   - fix wrong widths of enumerate cells caused by `hyperref` (#196)
