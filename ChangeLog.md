@@ -1,6 +1,7 @@
 # 2022-03-01: Version 2022A
   - make justifying the default in table cells (#69)
   - make justifying the default in table head/foot (#174)
+  - make \TblrNote overlap to the right side by default (#198)
   - restore paragraph parameters in table head/foot (#181)
   - fix multiline nonnumeric cells in `siunitx`'s `S` columns (#90)
   - fix wrong cell widths when using `font=\boldmath` option (#137)
