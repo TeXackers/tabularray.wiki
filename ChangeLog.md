@@ -8,6 +8,7 @@
   - fix `@` expression in math mode (#138)
   - fix vlines that cross double hlines caused by span cells (#141)
   - fix wrong counters in math mode for `counter` library (#154)
+  - fix wrong cell widths caused by `counter` library (#162)
   - fix wrong widths of enumerate cells caused by `hyperref` (#196)
   - don't add `headsep`/`footsep` if table head/foot is empty (#86)
   - normalize `\NewSomeThing` and `\DefSomeThing` commands (#115)
