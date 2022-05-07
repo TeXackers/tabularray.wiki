@@ -1,6 +1,6 @@
 # 2022-06-01: Version 2022B
   - provide `functional` library for doing functional programming in tables (#81)
-    + add outer specification `evaluate` for file inputing and table building
+    + add outer specification `evaluate` for file inputting and table building
     + add inner specification `process` for cell summing and conditional styling
     + add `\CellGetText`, `\CellSetText`, `\CellSetStyle`, `\RowSetStyle`, `\ColumnSetStyle`
   - make `tabularray` correctly nest in `align` environment (#143)
