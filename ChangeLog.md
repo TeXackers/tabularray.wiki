@@ -1,5 +1,5 @@
 # 2022-06-01: Version 2022B
-  - make tabularray correctly nest in align environment (#143)
+  - make `tabularray` correctly nest in `align` environment (#143)
 # 2022-03-01: Version 2022A
   - make justifying the default in table cells (#69)
   - make justifying the default in table head/foot (#174)
