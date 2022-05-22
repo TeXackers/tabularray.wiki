@@ -2,7 +2,7 @@
   - provide `functional` library for doing functional programming in tables (#81)
     + add outer specification `evaluate` for file inputting and table building
     + add inner specification `process` for cell summing and conditional styling
-    + add `\CellGetText`, `\CellSetText`, `\CellSetStyle`, `\RowSetStyle`, `\ColumnSetStyle`
+    + add `\cellGetText`, `\cellSetText`, `\cellSetStyle`, `\rowSetStyle`, `\columnSetStyle`
   - make `tabularray` correctly nest in `align` environment (#143)
   - add `guard` option in `siunitx` library (#175)
   - fix wrong page breaks of long tables with positive `\parskip` (#203)
