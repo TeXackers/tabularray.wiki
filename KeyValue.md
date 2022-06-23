@@ -59,3 +59,27 @@
 | `rightspace`  | `6pt` | `×` | `×` |
 | `leftspace+`  | `×`   | `×` | `×` |
 | `rightspace+` | `×`   | `×` | `×` |
+
+# Cells and Spancells
+
+## Keys for the Contents of Cells
+
+| Key Name | Initial Value | Default Value | Clear Value |
+| :---     | :---          | :---          | :---        |
+| `halign` | `j` | `×` | `×` |
+| `valign` | `t` | `×` | `×` |
+| `wd`     | `×` | `×` | `×` |
+| `bg`     | `×` | `×` | TODO (`bg=none`) |
+| `fg`     | `×` | `×` | TODO (`fg=none`) |
+| `font`   | `×` | `×` | TODO (`font=none`) |
+| `mode`   | `×` | `×` | `×` |
+| `cmd`    | `×` | `×` | TODO (`cmd=none`) |
+| `preto`  | `×` | `×` | TODO (`preto=none`) |
+| `appto`  | `×` | `×` | TODO (`appto=none`) |
+
+## Keys for the Multispans of Cells
+
+| Key Name | Initial Value | Default Value | Clear Value |
+| :---     | :---          | :---          | :---        |
+| `r` | `1` | `×` | `×` |
+| `c` | `1` | `×` | `×` |
