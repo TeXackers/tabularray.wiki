@@ -9,25 +9,25 @@
 | `vlines`        | `×` | `{dash=solid}` | TODO |
 | `vline{<nums>}` | `×` | `{dash=solid}` | TODO |
 
-## Keys in Hline Values
+## Keys in Hline Settings
 
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
 | `dash`     | `solid` | `×`    | `×` |
-| `text`     | `×`     | `×`    | `×` |
+| `text`     | `×`     | `×`    | TODO(`text=none` |
 | `wd`       | `0.4pt` | `×`    | `×` |
-| `fg`       | `×`     | `×`    | TODO |
+| `fg`       | `×`     | `×`    | TODO(`fg=none`) |
 | `leftpos`  | `1`     | `×`    | `×` |
 | `rightpos` | `1`     | `×`    | `×` |
 | `endpos`   | `false` | `true` | `×` |
 
-## Keys in Vline Values
+## Keys in Vline Settings
 
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
 | `dash`     | `solid` | `×`    | `×` |
-| `text`     | `×`     | `×`    | `×` |
+| `text`     | `×`     | `×`    | TODO(`text=none` |
 | `wd`       | `0.4pt` | `×`    | `×` |
-| `fg`       | `×`     | `×`    | TODO |
+| `fg`       | `×`     | `×`    | TODO(`fg=none`) |
 | `abovepos` | `0`     | `×`    | `×` |
 | `belowpos` | `0`     | `×`    | `×` |
