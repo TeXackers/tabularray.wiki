@@ -14,7 +14,7 @@
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
 | `dash`     | `solid` | `×`    | `×` |
-| `text`     | `×`     | `×`    | TODO |
+| `text`     | `×`     | `×`    | `×` |
 | `wd`       | `0.4pt` | `×`    | `×` |
 | `fg`       | `×`     | `×`    | TODO |
 | `leftpos`  | `1`     | `×`    | `×` |
@@ -26,7 +26,7 @@
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
 | `dash`     | `solid` | `×`    | `×` |
-| `text`     | `×`     | `×`    | TODO |
+| `text`     | `×`     | `×`    | `×` |
 | `wd`       | `0.4pt` | `×`    | `×` |
 | `fg`       | `×`     | `×`    | TODO |
 | `abovepos` | `0`     | `×`    | `×` |
