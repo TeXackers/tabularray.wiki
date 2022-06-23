@@ -13,21 +13,21 @@
 
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
-| `dash`     | `solid` | `×`    | TODO |
+| `dash`     | `solid` | `×`    | `×` |
 | `text`     | `×`     | `×`    | TODO |
-| `wd`       | `0.4pt` | `×`    | TODO |
+| `wd`       | `0.4pt` | `×`    | `×` |
 | `fg`       | `×`     | `×`    | TODO |
-| `leftpos`  | `1`     | `×`    | TODO |
-| `rightpos` | `1`     | `×`    | TODO |
-| `endpos`   | `false` | `true` | TODO |
+| `leftpos`  | `1`     | `×`    | `×` |
+| `rightpos` | `1`     | `×`    | `×` |
+| `endpos`   | `false` | `true` | `×` |
 
 ## Keys in Vline Values
 
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
-| `dash`     | `solid` | `×`    | TODO |
+| `dash`     | `solid` | `×`    | `×` |
 | `text`     | `×`     | `×`    | TODO |
-| `wd`       | `0.4pt` | `×`    | TODO |
+| `wd`       | `0.4pt` | `×`    | `×` |
 | `fg`       | `×`     | `×`    | TODO |
-| `abovepos` | `0`     | `×`    | TODO |
-| `belowpos` | `0`     | `×`    | TODO |
+| `abovepos` | `0`     | `×`    | `×` |
+| `belowpos` | `0`     | `×`    | `×` |
