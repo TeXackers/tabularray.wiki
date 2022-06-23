@@ -14,9 +14,9 @@
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
 | `dash`     | `solid` | `×`    | `×` |
-| `text`     | `×`     | `×`    | TODO(`text=none` |
+| `text`     | `×`     | `×`    | TODO (`text=none`) |
 | `wd`       | `0.4pt` | `×`    | `×` |
-| `fg`       | `×`     | `×`    | TODO(`fg=none`) |
+| `fg`       | `×`     | `×`    | TODO (`fg=none`) |
 | `leftpos`  | `1`     | `×`    | `×` |
 | `rightpos` | `1`     | `×`    | `×` |
 | `endpos`   | `false` | `true` | `×` |
@@ -26,8 +26,8 @@
 | Key Name | Initial Value | Default Value | Clear Value |
 | :---     | :---          | :---          | :---        |
 | `dash`     | `solid` | `×`    | `×` |
-| `text`     | `×`     | `×`    | TODO(`text=none` |
+| `text`     | `×`     | `×`    | TODO (`text=none`) |
 | `wd`       | `0.4pt` | `×`    | `×` |
-| `fg`       | `×`     | `×`    | TODO(`fg=none`) |
+| `fg`       | `×`     | `×`    | TODO (`fg=none`) |
 | `abovepos` | `0`     | `×`    | `×` |
 | `belowpos` | `0`     | `×`    | `×` |
