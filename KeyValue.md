@@ -31,3 +31,31 @@
 | `fg`       | `×`     | `×`    | TODO (`fg=none`) |
 | `abovepos` | `0`     | `×`    | `×` |
 | `belowpos` | `0`     | `×`    | `×` |
+
+# Hborders and Vborders
+
+## Hborder and Vborder Keys
+
+| Key Name | Initial Value | Default Value | Clear Value |
+| :---     | :---          | :---          | :---        |
+| `hborder{<nums>}` | `×` | `×` | `×` |
+| `vborder{<nums>}` | `×` | `×` | `×` |
+
+## Keys in Hborder Settings
+
+| Key Name | Initial Value | Default Value | Clear Value |
+| :---     | :---          | :---          | :---        |
+| `pagebreak`   | `auto` | `×` | `×` |
+| `abovespace`  | `2pt`  | `×` | `×` |
+| `belowspace`  | `2pt`  | `×` | `×` |
+| `abovespace+` | `×`    | `×` | `×` |
+| `belowspace+` | `×`    | `×` | `×` |
+
+## Keys in Vborder Settings
+
+| Key Name | Initial Value | Default Value | Clear Value |
+| :---     | :---          | :---          | :---        |
+| `leftspace`   | `6pt` | `×` | `×` |
+| `rightspace`  | `6pt` | `×` | `×` |
+| `leftspace+`  | `×`   | `×` | `×` |
+| `rightspace+` | `×`   | `×` | `×` |
