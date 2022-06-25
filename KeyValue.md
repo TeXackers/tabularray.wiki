@@ -74,8 +74,8 @@
 | `font`   | `×` | `×` | TODO (`font=none`) |
 | `mode`   | `×` | `×` | `×` |
 | `cmd`    | `×` | `×` | TODO (`cmd=none`) |
-| `preto`  | `×` | `×` | TODO (`preto=none`) |
-| `appto`  | `×` | `×` | TODO (`appto=none`) |
+| `preto`  | `×` | `×` | `×` |
+| `appto`  | `×` | `×` | `×` |
 
 ## Keys for the Multispans of Cells
 
