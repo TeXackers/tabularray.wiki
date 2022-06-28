@@ -1,4 +1,4 @@
-# 2022-09-01: Version 2022C
+# 2022-07-01: Version 2022C
   - fix wrong calculation of border sizes (#260)
   - avoid adding struts before and after cell text (#265)
   - fix extra line breaks when cells begin or end with CJK punctuations (#145, #257)
