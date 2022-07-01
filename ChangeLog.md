@@ -5,6 +5,7 @@
   - make `\pagebreak` and `\nopagebreak` accept an optional argument (#259)
   - restore table commands before building cells (#31)
   - share `rownum` and `colnum` counters (#269, davidcarlisle/dpctex#33)
+  - remove TeX.SE from support sites in manual
 # 2022-06-01: Version 2022B
   - provide `functional` library for doing functional programming in tables (#81)
     + add outer specification `evaluate` for file inputting and table building
