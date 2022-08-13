@@ -1,4 +1,5 @@
 # 2022-07-01: Version 2022C
+
   - fix wrong calculation of border sizes (#260)
   - avoid adding struts before and after cell text (#265)
   - fix extra line breaks when cells begin or end with CJK punctuations (#145, #257)
@@ -6,7 +7,9 @@
   - restore table commands before building cells (#31)
   - share `rownum` and `colnum` counters (#269, davidcarlisle/dpctex#33)
   - replace TeXSE with TopAnswersTeX in support sites
+
 # 2022-06-01: Version 2022B
+
   - provide `functional` library for doing functional programming in tables (#81)
     + add outer specification `evaluate` for file inputting and table building
     + add inner specification `process` for cell summing and conditional styling
@@ -15,7 +18,11 @@
   - add `guard` option in `siunitx` library (#175)
   - fix wrong page breaks of long tables with positive `\parskip` (#203)
   - fix missing first and last hlines in subtables (#227)
+
+This version was included in Overleaf installation of TeX Live 2022.
+
 # 2022-03-01: Version 2022A
+
   - make justifying the default in table cells (#69)
   - make justifying the default in table head/foot (#174)
   - make \TblrNote overlap to the right side by default (#198)
@@ -40,11 +47,15 @@
   - allow to rollback to version 2021 by `\usepackage{tabularray}[=v2021]` (#28)
   - update change log on wiki page of the project (#95)
   - rename `README` as `README.txt` and add `CONTRIBUTING.txt` (#178)
+
 # 2021-12-01: Version 2021Q
+
   - fix missing last row (#114)
   - use `\thetable` in `caption-lot` template (#126)
   - add missing `\therownum`, `\thecolnum`, `\therowcount`, `\thecolcount` (#129)
+
 # 2021-10-01: Version 2021P
+
   - fix lost lines in some long tables in PDF readers (#88)
   - add `counter` library for manipulate LaTeX counters (#89)
   - add `mode` option for cells/columns/rows (#45)
@@ -54,7 +65,9 @@
   - use `\tablename` in `caption-tag` templates (#103)
   - fix an error caused by `verb` option (#112)
   - update `endpos` and `expand` options in the manual (#92, #110)
+
 # 2021-09-01: Version 2021N
+
   - add crossing and trimming options for hlines and vlines (#55)
   - add trim options for `\cmidrule` command (#41)
   - add vertical spaces below and above booktabs rules (#79)
@@ -70,7 +83,9 @@
   - remove `\par` tokens at the beginning and at the end of cell text (#32)
   - fix blank page in long tables when using `\newpage` command (#39)
   - fix blank page after `\section` starts at the top of a page (#42)
+
 # 2021-08-01: Version 2021M
+
   - expand every occurrence of the specified macro once (#18, #23)
   - provide some table commands (T-F-S/csvsimple#12)
   - use `X`, `Y`, `Z` for the last three childs in child selectors (#24)
@@ -81,7 +96,9 @@
   - define `empty` template for every elements
   - implement `\caption[]{text}` and `\caption*{text}` (#25)
   - implement floatable tall tables (#26)
+
 # 2021-07-01: Version 2021L
+
   - add full support for long tables with `longtblr` environment
   - add templates for caption and continuation text and table footnotes
   - add templates `firsthead`, `middlehead`, `lasthead`, `firstfoot`, `middlefoot`, `lastfoot` (#12)
@@ -99,15 +116,23 @@
   - add `preto`/`appto`/`cmd` options for cells/rows/columns (#18)
   - fix problem with `\relax` after `\\` or `\hline` (#20)
   - update the manual and add three chapters
+
+This version was included in Overleaf installation of TeX Live 2021.
+
 # 2021-06-05: Version 2021K
+
   - make it run much faster by using less property lists
   - fix child selectors with more than nine childs
   - allow to change `rulesep`
   - add `fg` and `font` options
   - include old version as `tabularray-2021.sty`
+
 # 2021-05-25: Version 2021J
+
   - compatible with TeX Live 2020
   - document `\SetTblrTracing` command
   - avoid "need 0.0pt more!" warnings
+
 # 2021-05-13: Version 2021H
+
   - first public release
