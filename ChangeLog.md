@@ -19,7 +19,7 @@
   - fix wrong page breaks of long tables with positive `\parskip` (#203)
   - fix missing first and last hlines in subtables (#227)
 
-This version was included in Overleaf installation of TeX Live 2022.
+$\textcolor{blue}{\text{This version was included in Overleaf installation of TeX Live 2022}}$
 
 # 2022-03-01: Version 2022A
 
@@ -117,7 +117,7 @@ This version was included in Overleaf installation of TeX Live 2022.
   - fix problem with `\relax` after `\\` or `\hline` (#20)
   - update the manual and add three chapters
 
-This version was included in Overleaf installation of TeX Live 2021.
+$\textcolor{blue}{\text{This version was included in Overleaf installation of TeX Live 2021}}$
 
 # 2021-06-05: Version 2021K
 
