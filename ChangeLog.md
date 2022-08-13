@@ -9,6 +9,7 @@
   - replace TeXSE with TopAnswersTeX in support sites
 
 # 2022-06-01: Version 2022B
+$\textcolor{blue}{\text{This version is included in Overleaf installation of TeX Live 2022}}$
 
   - provide `functional` library for doing functional programming in tables (#81)
     + add outer specification `evaluate` for file inputting and table building
@@ -18,8 +19,6 @@
   - add `guard` option in `siunitx` library (#175)
   - fix wrong page breaks of long tables with positive `\parskip` (#203)
   - fix missing first and last hlines in subtables (#227)
-
-$\textcolor{blue}{\text{This version was included in Overleaf installation of TeX Live 2022}}$
 
 # 2022-03-01: Version 2022A
 
@@ -98,6 +97,7 @@ $\textcolor{blue}{\text{This version was included in Overleaf installation of Te
   - implement floatable tall tables (#26)
 
 # 2021-07-01: Version 2021L
+$\textcolor{blue}{\text{This version is included in Overleaf installation of TeX Live 2021}}$
 
   - add full support for long tables with `longtblr` environment
   - add templates for caption and continuation text and table footnotes
@@ -116,8 +116,6 @@ $\textcolor{blue}{\text{This version was included in Overleaf installation of Te
   - add `preto`/`appto`/`cmd` options for cells/rows/columns (#18)
   - fix problem with `\relax` after `\\` or `\hline` (#20)
   - update the manual and add three chapters
-
-$\textcolor{blue}{\text{This version was included in Overleaf installation of TeX Live 2021}}$
 
 # 2021-06-05: Version 2021K
 
