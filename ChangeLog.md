@@ -9,7 +9,7 @@
   - replace TeXSE with TopAnswersTeX in support sites
 
 # 2022-06-01: Version 2022B
-$\textcolor{blue}{\text{This version is included in Overleaf installation of TeX Live 2022}}$
+$\textcolor{blue}{\text{It is included in Overleaf installation of TeX Live 2022}}$
 
   - provide `functional` library for doing functional programming in tables (#81)
     + add outer specification `evaluate` for file inputting and table building
