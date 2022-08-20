@@ -9,7 +9,7 @@
   - replace TeXSE with TopAnswersTeX in support sites
 
 # 2022-06-01: Version 2022B
-$\textcolor{blue}{\text{Included in Overleaf installation of TeX Live 2022}}$
+$\textcolor{blue}{\text{It is in Overleaf installation of TeX Live 2022}}$
 
   - provide `functional` library for doing functional programming in tables (#81)
     + add outer specification `evaluate` for file inputting and table building
@@ -97,7 +97,7 @@ $\textcolor{blue}{\text{Included in Overleaf installation of TeX Live 2022}}$
   - implement floatable tall tables (#26)
 
 # 2021-07-01: Version 2021L
-$\textcolor{blue}{\text{Included in Overleaf installation of TeX Live 2021}}$
+$\textcolor{blue}{\text{It is in Overleaf installation of TeX Live 2021}}$
 
   - add full support for long tables with `longtblr` environment
   - add templates for caption and continuation text and table footnotes
