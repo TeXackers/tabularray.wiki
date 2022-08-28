@@ -1,3 +1,7 @@
+# 2022-11-01: Version 2022D
+  - add inner key `delimiter` and its `left` and `right` subkeys (#300)
+  - fix wrong delimiter positions of delimited matrixes in `amsmath` library (#300)
+
 # 2022-07-01: Version 2022C
 
   - fix wrong calculation of border sizes (#260)
