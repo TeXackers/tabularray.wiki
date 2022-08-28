@@ -97,7 +97,7 @@
   - implement floatable tall tables (#26)
 
 # 2021-07-01: Version 2021L
-**It is in Overleaf installation of [TeX Live 2021]((https://www.overleaf.com/blog/tex-live-2021-now-available)).**
+**It is in Overleaf installation of [TeX Live 2021](https://www.overleaf.com/blog/tex-live-2021-now-available).**
 
   - add full support for long tables with `longtblr` environment
   - add templates for caption and continuation text and table footnotes
