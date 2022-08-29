@@ -1,6 +1,6 @@
 # 2022-11-01: Version 2022D
   - add inner key `delimiter` and its `left` and `right` subkeys (#300)
-  - fix wrong delimiter positions of delimited matrixes in `amsmath` library (#300)
+  - fix wrong delimiter positions of delimited matrices in `amsmath` library (#300)
   - add `\tblrcontheadname` and `\tblrcontfootname` for `babel` translations (#167)
   - allow setting multiple environments at the same time (#37)
 
