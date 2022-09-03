@@ -3,6 +3,7 @@
   - fix wrong delimiter positions of delimited matrices in `amsmath` library (#300)
   - add `\tblrcontheadname` and `\tblrcontfootname` for `babel` translations (#167)
   - allow setting multiple environments at the same time (#37)
+  - add `nameref` and `zref` libraries (#256)
 
 # 2022-07-01: Version 2022C
 
