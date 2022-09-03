@@ -4,6 +4,7 @@
   - add `\tblrcontheadname` and `\tblrcontfootname` for `babel` translations (#167)
   - allow setting multiple environments at the same time (#37)
   - add `nameref` and `zref` libraries (#256)
+  - fix a mistake in storing styles of elements (#286)
 
 # 2022-07-01: Version 2022C
 
