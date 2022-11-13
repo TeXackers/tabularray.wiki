@@ -1,3 +1,7 @@
+# 2023-03-01: Version 2023A
+  - add `\empty` as a table command (#328)
+  - allow to define `\relax` as a table command (#328)
+
 # 2022-11-01: Version 2022D
   - add inner key `delimiter` and its `left` and `right` subkeys (#300)
   - fix wrong delimiter positions of delimited matrices in `amsmath` library (#300)
