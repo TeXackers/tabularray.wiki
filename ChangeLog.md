@@ -1,6 +1,7 @@
 # 2023-03-01: Version 2023A
   - add `\empty` as a table command (#328)
   - allow to define `\relax` as a table command (#328)
+  - fix vline positions when `belowpos=0` (#272)
 
 # 2022-11-01: Version 2022D
   - add inner key `delimiter` and its `left` and `right` subkeys (#300)
