@@ -4,6 +4,7 @@
   - fix vline positions when `belowpos=0` (#272)
   - allow to evaluate all functions in the table body (#254)
   - fix wrong `capcont` template when `label=none` (#335)
+  - add `\lTblrMeasuringBool` for measuring phase (#179)
 
 # 2022-11-01: Version 2022D
   - add inner key `delimiter` and its `left` and `right` subkeys (#300)
