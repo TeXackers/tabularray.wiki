@@ -39,4 +39,4 @@ These variables are updated by `html` library before building every cell (you ne
 * `\lTblrCellRightBorderWidthTl`
 * `\lTblrCellRihgtBorderColorTl`
 
-In the above variables, `BorderStyle`, `BorderWidth`, `BorderColor` are similar to `border-style`, `border-width`, `border-color` in `HTML/CSS`, respectively.
+In the above variables, `BorderStyle`, `BorderWidth`, `BorderColor` are similar to `border-style`, `border-width`, `border-color` in `HTML/CSS`, respectively. `BorderStyle` and `BorderColor` are empty by default.
