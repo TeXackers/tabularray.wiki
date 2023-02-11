@@ -21,7 +21,7 @@ These variable are *stable* and always available throughout the whole typesettin
 These variables are *stable* and updated by default before building every cell:
 
 - `rownum` counter: the row index number of current cell
-- `colnum` counter: the column idnex number of current cell
+- `colnum` counter: the column index number of current cell
 - `\leftsep` dimension: left separation space of current cell
 - `\rightsep` dimension: right separation space of current cell
 - `\abovesep` dimension: above separation space of current cell
