@@ -24,7 +24,7 @@ These variables are *stable* and updated by default before building every cell:
 - `\abovesep` dimension: above separation space of current cell
 - `\belowsep` dimension: below separation space of current cell
 
-This variable is always available throughout the whole typesetting process of `tabularray`:
+This variable is always available throughout the whole typesetting process of tables:
 
 * `\lTblrMeasuringBool`: if `tabularray` is doing trial typesetting.
 
