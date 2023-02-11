@@ -13,12 +13,15 @@ You need to write `\UseTblrLibrary{hook}` to use these hooks.
 
 # Public `tabularray` variables
 
+These variable are *stable* and always available throughout the whole typesetting process of tables:
+
+- `rowcount` counter: total number of rows
+- `colcount` counter: total number of columns
+
 These variables are *stable* and updated by default before building every cell:
 
 - `rownum` counter: the row index number of current cell
 - `colnum` counter: the column idnex number of current cell
-- `rowcount` counter: total number of rows
-- `colcount` counter: total number of columns
 - `\leftsep` dimension: left separation space of current cell
 - `\rightsep` dimension: right separation space of current cell
 - `\abovesep` dimension: above separation space of current cell
