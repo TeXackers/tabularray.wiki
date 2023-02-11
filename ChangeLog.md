@@ -6,6 +6,7 @@
   - fix wrong `capcont` template when `label=none` (#335)
   - add `\lTblrMeasuringBool` for measuring phase (#179)
   - extend from `X-Z` to `U-Z` for the last childs (#353)
+  - add new chapter "Tips and Tricks" in manual
 
 # 2022-11-01: Version 2022D
   - add inner key `delimiter` and its `left` and `right` subkeys (#300)
