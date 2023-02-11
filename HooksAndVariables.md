@@ -1,4 +1,4 @@
-**The public hooks and variables described here are _experimental_: they may be modified or removed in the future if necessary!**
+**The public hooks and variables described here (except for eight of them) are _experimental_: they may be modified or removed in the future if necessary!**
 
 # Public `tabularray` hooks
 
