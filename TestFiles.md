@@ -81,3 +81,9 @@
 | `rowcol-002` | `rowsep` and `colsep` options |
 | `rowcol-003` | `\\*[dimen]`, `\\\relax`, `\hline\relax` |
 | `rowcol-004` | `X` columns with positive and negative coefficients |
+
+# Test files for verbetims
+
+| Test file  | What it tests |
+| :---       | :---          |
+| `verb-001` | `\verb` command and `verb` option |
