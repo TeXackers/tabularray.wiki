@@ -23,13 +23,13 @@
 | `color-003` | `bg` and `hspan` options for multicolumn cells |
 | `color-004` | `bg`, `vspan` and `valign` options for multirow cells  |
 | `color-005` | `bg` option for both multirow and multicolumn cells |
-| `color-006` | even and odd selectors with options |
 
 # Test files for extra interfaces
 
 | Test file   | What it tests |
 | :---        | :---          |
 | `extra-001` | `expand` outer option |
+| `extra-002` | `old`/`even` selectors and `U-Z` indexes |
 
 # Test files for hlines and vlines
 
