@@ -30,3 +30,11 @@
 | Test file   | What it tests |
 | :---        | :---          |
 | `extra-001` | `expand` outer option |
+
+# Test files for hlines and vlines
+
+| Test file    | What it tests |
+| :---         | :---          |
+| `hvline-001` | hlines and vlines with different styles and widths, `\hline` command |
+| `hvline-002` | hlines and vlines in large tables |
+| `hvline-003` | `leftpos`, `rightpos`, `abovepos`, `belowpos`, `\hline` and `\cline` |
