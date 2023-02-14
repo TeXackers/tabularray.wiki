@@ -41,8 +41,8 @@
 
 # Test files for libraries
 
-| Test file   | What it tests |
-| :---        | :---          |
+| Test file     | What it tests |
+| :---          | :---          |
 | `library-001` | `booktabs` library and `\toprule`, `\midrule`, `\bottomrule` |
 | `library-002` | `diagbox` library |
 | `library-003` | `siunitx` library and table format |
