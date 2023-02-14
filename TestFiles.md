@@ -29,7 +29,7 @@
 | Test file   | What it tests |
 | :---        | :---          |
 | `extra-001` | `expand` outer option |
-| `extra-002` | `old`/`even` selectors and `U-Z` indexes |
+| `extra-002` | `odd`/`even` selectors and `U-Z` indexes |
 
 # Test files for hlines and vlines
 
