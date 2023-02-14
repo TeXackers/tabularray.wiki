@@ -82,7 +82,7 @@
 | `rowcol-003` | `\\*[dimen]`, `\\\relax`, `\hline\relax` |
 | `rowcol-004` | `X` columns with positive and negative coefficients |
 
-# Test files for verbetims
+# Test files for verbatims
 
 | Test file  | What it tests |
 | :---       | :---          |
