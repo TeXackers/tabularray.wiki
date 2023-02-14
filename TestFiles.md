@@ -73,3 +73,11 @@
 | `long-009` | long tables and positive `\parskip` |
 | `long-010` | long tables and `label=none` option |
 
+# Test files for rows and columns
+
+| Test file    | What it tests |
+| :---         | :---          |
+| `rowcol-001` | row and column types `@`, `!`, `>`, `<` |
+| `rowcol-002` | `rowsep` and `colsep` options |
+| `rowcol-003` | `\\*[dimen]`, `\\\relax`, `\hline\relax` |
+| `rowcol-004` | `X` columns with positive and negative coefficients |
