@@ -38,3 +38,23 @@
 | `hvline-001` | hlines and vlines with different styles and widths, `\hline` command |
 | `hvline-002` | hlines and vlines in large tables |
 | `hvline-003` | `leftpos`, `rightpos`, `abovepos`, `belowpos`, `\hline` and `\cline` |
+
+# Test files for libraries
+
+| Test file   | What it tests |
+| :---        | :---          |
+| `library-001` | `booktabs` library and `\toprule`, `\midrule`, `\bottomrule` |
+| `library-002` | `diagbox` library |
+| `library-003` | `siunitx` library and table format |
+| `library-004` | `siunitx` library and table alignment |
+| `library-005` | `booktabs` library and trim options and extra commands |
+| `library-006` | `counter` library |
+| `library-007` | `siunitx` library and `s` column |
+| `library-008` | `amsmath` library and its environments |
+| `library-009` | `siunitx` library and multiline cells |
+| `library-010` | `functional` library |
+| `library-011` | `siunitx` library and `guard` option |
+| `library-012` | `nameref` library |
+| `library-013` | `zref` library |
+| `library-014` | `amsmath` library and `delimiter` option |
+
