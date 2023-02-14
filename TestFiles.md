@@ -58,3 +58,18 @@
 | `library-013` | `zref` library |
 | `library-014` | `amsmath` library and `delimiter` option |
 
+# Test files for long tables
+
+| Test file  | What it tests |
+| :---       | :---          |
+| `long-001` | long tables with `\NewTblrTheme`, `\SetTblrStyle`, `\TblrNote` |
+| `long-002` | long tables with single row pages |
+| `long-003` | long tables with `\pagebreak`, `\nopagebreak` |
+| `long-004` | tall tables and `\TblrOverlap` command |
+| `long-005` | long tables and blank page when using `\newpage` |
+| `long-006` | long tables after `\section` commands |
+| `long-007` | long tables and `pagebreak` option in `hborder` |
+| `long-008` | long tables and first and last hlines in subtables |
+| `long-009` | long tables and positive `\parskip` |
+| `long-010` | long tables and `label=none` option |
+
