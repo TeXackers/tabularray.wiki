@@ -82,6 +82,24 @@
 | `rowcol-003` | `\\*[dimen]`, `\\\relax`, `\hline\relax` |
 | `rowcol-004` | `X` columns with positive and negative coefficients |
 
+# Test files for tables
+
+| Test file   | What it tests |
+| :---        | :---          |
+| `table-001` | start `tabularray` in vertical mode |
+| `table-002` | vertical alignment of tables |
+| `table-003` | `baseline` outer option |
+| `table-004` | table nesting |
+| `table-005` | `stretch` option |
+| `table-006` | `\SetTblrDefault` command |
+| `table-007` | table in math and `mode` option |
+| `table-008` | `rownum`, `colnum`, `rowcount`, `colcount` counters |
+| `table-009` | `rulesep` option |
+| `table-010` | space and `\par` tokens in cells |
+| `table-011` | lists and `\color` with `measure=vbox` |
+| `table-012` | `tabularray` in `align` environment |
+| `table-013` | `\SetTblrInner` and `\SetTblrOuter` commands |
+
 # Test files for verbatims
 
 | Test file  | What it tests |
