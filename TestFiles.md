@@ -13,3 +13,14 @@
 | `cell-009` | both multirow and multicolumn cells |
 | `cell-010` | `cmd` option |
 | `cell-011` | `stretch` option without struts |
+
+# Test files for colors
+
+| Test file   | What it tests |
+| :---        | :---          |
+| `color-001` | `bg`, `fg`, `font` and `measure` options for cells |
+| `color-002` | `bg` options for rows and columns |
+| `color-003` | `bg` and `hspan` options for multicolumn cells |
+| `color-004` | `bg`, `vspan` and `valign` options for multirow cells  |
+| `color-005` | `bg` option for both multirow and multicolumn cells |
+| `color-006` | even and odd selectors with options |
