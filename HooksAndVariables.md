@@ -4,10 +4,12 @@
 
 The latest `tabularray` package provides some hooks with `hook` library, for `tagpdf`, `tex4ht`, `lwarp` and other packages.
 
-* `tabularray/trial/before` and `tabularray/trial/after`: can be used to disable somethings in trial typesetting.
-* `tabularray/table/before` and `tabularray/table/after`: can be used to add `<table>` and `</table>` tags.
-* `tabularray/row/before` and `tabularray/row/after`: can be used to add `<tr>` and `</tr>` tags.
-* `tabularray/cell/before` and `tabularray/cell/after`: can be used to add `<td>` and `</td>` tags.
+| Hook names  | How to use them |
+| :---        | :---            |
+| `tabularray/trial/before`<br/>`tabularray/trial/after` | can be used to disable some commands in trial typesetting |
+| `tabularray/table/before`<br/>`tabularray/table/after` | can be used to add `<table>` and `</table>` tags |
+| `tabularray/row/before`<br/>`tabularray/row/after` | can be used to add `<tr>` and `</tr>` tags |
+| `tabularray/cell/before`<br/>`tabularray/cell/after` | can be used to add `<td>` and `</td>` tags |
 
 You need to write `\UseTblrLibrary{hook}` to use these hooks.
 
