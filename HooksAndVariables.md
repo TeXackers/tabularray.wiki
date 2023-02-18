@@ -6,10 +6,10 @@ The latest `tabularray` package provides some hooks with `hook` library, for `ta
 
 | Hook names  | How to use them |
 | :---        | :---            |
-| `tabularray/trial/before`<br/>`tabularray/trial/after` | can be used to disable some commands in trial typesetting |
-| `tabularray/table/before`<br/>`tabularray/table/after` | can be used to add `<table>` and `</table>` tags |
-| `tabularray/row/before`<br/>`tabularray/row/after` | can be used to add `<tr>` and `</tr>` tags |
-| `tabularray/cell/before`<br/>`tabularray/cell/after` | can be used to add `<td>` and `</td>` tags |
+| `tabularray/trial/before`<br/>`tabularray/trial/after` | you can disable/enable some commands in trial typesetting |
+| `tabularray/table/before`<br/>`tabularray/table/after` | you can insert `<table>` and `</table>` tags respectively |
+| `tabularray/row/before`<br/>`tabularray/row/after` | you can insert `<tr>` and `</tr>` tags respectively |
+| `tabularray/cell/before`<br/>`tabularray/cell/after` | yon can insert `<td>` and `</td>` tags respectively |
 
 You need to write `\UseTblrLibrary{hook}` to use these hooks.
 
