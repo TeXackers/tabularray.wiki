@@ -6,7 +6,7 @@
   - add `\empty` as a table command (#328)
   - allow to define `\relax` as a table command (#328)
   - fix wrong `capcont` template when `label=none` (#335)
-  - extend from `X-Z` to `U-Z` for the last childs (#353)
+  - extend from `X-Z` to `U-Z` for the last children (#353)
   - add new chapter "Tips and Tricks" in manual
 
 # 2022-11-01: Version 2022D
