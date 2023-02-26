@@ -1,5 +1,5 @@
 # 2023-03-01: Version 2023A
-  - mark inner key as obsolete for future removal 
+  - mark inner key `verb` as obsolete for future removal (#294, #358, #370)
   - add `\empty` as a table command (#328)
   - allow to define `\relax` as a table command (#328)
   - fix vline positions when `belowpos=0` (#272)
