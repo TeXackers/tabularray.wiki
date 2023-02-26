@@ -1,11 +1,11 @@
 # 2023-03-01: Version 2023A
-  - mark inner key `verb` as obsolete for future removal (#294, #358, #370)
+  - mark inner key `verb` as obsolete for future removal (#104, #294, #358, #370)
+  - add experimental `\lTblrMeasuringBool` for measuring phase (#179)
+  - allow to evaluate all functions in the table body (#254)
+  - fix vline positions when `belowpos=0` (#272)
   - add `\empty` as a table command (#328)
   - allow to define `\relax` as a table command (#328)
-  - fix vline positions when `belowpos=0` (#272)
-  - allow to evaluate all functions in the table body (#254)
   - fix wrong `capcont` template when `label=none` (#335)
-  - add `\lTblrMeasuringBool` for measuring phase (#179)
   - extend from `X-Z` to `U-Z` for the last childs (#353)
   - add new chapter "Tips and Tricks" in manual
 
