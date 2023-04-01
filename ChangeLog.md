@@ -1,3 +1,6 @@
+# 2023-09-01: Version 2023B
+  - add experimental `hook` and `html` libraries (#197)
+
 # 2023-03-01: Version 2023A
   - mark inner key `verb` as obsolete for future removal (#104, #294, #358, #370)
   - add experimental `\lTblrMeasuringBool` for measuring phase (#179)
