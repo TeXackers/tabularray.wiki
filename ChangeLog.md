@@ -1,5 +1,9 @@
-# 2024-04-01: Version 2024A
+# 2024-02-16: Version 2024A
+  - fix undefined props with latest l3kernel (#22, #474) 
   - add experimental `hook` and `html` libraries (#197)
+  - only run code of the same library once (#364)
+  - fix incorrect `longtblr` pagebreaks before sectioning commands (#361)
+  - expand multiple macros with outer key `expand` (#77)
 
 # 2023-03-01: Version 2023A
   - mark inner key `verb` as obsolete for future removal (#104, #294, #358, #370)
