@@ -4,6 +4,7 @@
   - only run code of the same library once (#364)
   - fix incorrect `longtblr` pagebreaks before sectioning commands (#361)
   - expand multiple macros with outer key `expand` (#77)
+  - update rollback release 2021 to version 2021R
 
 # 2023-03-01: Version 2023A
   - mark inner key `verb` as obsolete for future removal (#104, #294, #358, #370)
