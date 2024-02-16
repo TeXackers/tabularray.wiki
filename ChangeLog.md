@@ -1,3 +1,5 @@
+# 2024-09-01: Version 2024B
+
 # 2024-02-16: Version 2024A
   - fix undefined props with latest l3kernel (#22, #474) 
   - add experimental `hook` and `html` libraries (#197)
