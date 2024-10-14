@@ -1,4 +1,4 @@
-# 2024-09-01: Version 2024B
+# 2025-09-01: Version 2025A
 
 # 2024-02-16: Version 2024A
   - fix undefined props with latest l3kernel (#22, #474) 
