@@ -1,4 +1,5 @@
 # 2025-09-01: Version 2025A
+  - add `keyvalue` library for evaluating inner spec (#270)
 
 # 2024-02-16: Version 2024A
   - fix undefined props with latest l3kernel (#22, #474) 
@@ -85,7 +86,7 @@
 # 2021-10-01: Version 2021P
 
   - fix lost lines in some long tables in PDF readers (#88)
-  - add `counter` library for manipulate LaTeX counters (#89)
+  - add `counter` library for manipulating LaTeX counters (#89)
   - add `mode` option for cells/columns/rows (#45)
   - allow to modify `fg` settings (#62)
   - allow to modify `cmd` settings (#57)
