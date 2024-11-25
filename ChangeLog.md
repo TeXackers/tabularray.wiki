@@ -1,5 +1,6 @@
 # 2025-09-01: Version 2025A
   - evaluate inner specifications with `functional` library (#270)
+  - load `tabularray` libraries in external files (#532)
 
 # 2024-02-16: Version 2024A
   - fix undefined props with latest l3kernel (#22, #474) 
