@@ -100,8 +100,3 @@
 | `table-012` | `tabularray` in `align` environment |
 | `table-013` | `\SetTblrInner` and `\SetTblrOuter` commands |
 
-# Test files for verbatims
-
-| Test file  | What it tests |
-| :---       | :---          |
-| `verb-001` | `\verb` command and `verb` option |
