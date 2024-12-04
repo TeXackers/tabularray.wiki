@@ -38,6 +38,7 @@
 | `hvline-001` | hlines and vlines with different styles and widths, `\hline` command |
 | `hvline-002` | hlines and vlines in large tables |
 | `hvline-003` | `leftpos`, `rightpos`, `abovepos`, `belowpos`, `\hline` and `\cline` |
+| `hvline-004` | `text` |
 
 # Test files for libraries
 
