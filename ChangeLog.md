@@ -1,17 +1,20 @@
-## 2025-04-01: Version 2025A
+All notable changes to this project will be documented here.
+The format is based on [Keep a Changelog](https://keepachangelog.com).
 
-### Added
+# 2025-04-01: Version 2025A
+
+## Added
 
 - evaluate inner specifications with `functional` library ([#270])
 - load `tabularray` libraries in external files ([#532])
 
-### Changed
+## Changed
 
-### Deprecated
+## Deprecated
 
-### Fixed
+## Fixed
 
-### Removed
+## Removed
 
 - remove deprecated inner key `verb` ([#530])
 
