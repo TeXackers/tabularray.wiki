@@ -1,6 +1,19 @@
-# 2025-04-01: Version 2025A
-  - evaluate inner specifications with `functional` library (#270)
-  - load `tabularray` libraries in external files (#532)
+## 2025-04-01: Version 2025A
+
+### Added
+
+- evaluate inner specifications with `functional` library ([#270])
+- load `tabularray` libraries in external files ([#532])
+
+### Changed
+
+### Deprecated
+
+### Fixed
+
+### Removed
+
+- remove deprecated inner key `verb` ([#530])
 
 # 2024-02-16: Version 2024A
   - fix undefined props with latest l3kernel (#22, #474) 
@@ -165,3 +178,22 @@
 # 2021-05-13: Version 2021H
 
   - first public release
+
+[#270]: https://github.com/lvjr/tabularray/issues/270
+[#530]: https://github.com/lvjr/tabularray/issues/530
+[#532]: https://github.com/lvjr/tabularray/issues/532
+
+[Unreleased]: https://github.com/lvjr/tabularray/compare/2024A...HEAD
+[v2024A]: https://github.com/lvjr/tabularray/compare/2023A...2024A
+[v2023A]: https://github.com/lvjr/tabularray/compare/2022D...2023A
+[v2022D]: https://github.com/lvjr/tabularray/compare/2022C...2022D
+[v2022C]: https://github.com/lvjr/tabularray/compare/2022B...2022C
+[v2022B]: https://github.com/lvjr/tabularray/compare/2022A...2022B
+[v2022A]: https://github.com/lvjr/tabularray/compare/2021Q...2022A
+[v2021Q]: https://github.com/lvjr/tabularray/compare/2021P...2021Q
+[v2021P]: https://github.com/lvjr/tabularray/compare/2021N...2021P
+[v2021N]: https://github.com/lvjr/tabularray/compare/2021M...2021N
+[v2021M]: https://github.com/lvjr/tabularray/compare/2021L...2021M
+[v2021L]: https://github.com/lvjr/tabularray/compare/2021K...2021L
+[v2021K]: https://github.com/lvjr/tabularray/compare/2021J...2021K
+[v2021J]: https://github.com/lvjr/tabularray/compare/2021H...2021J
