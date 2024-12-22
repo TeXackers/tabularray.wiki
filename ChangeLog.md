@@ -46,8 +46,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 
 ## Removed
 
-- remove deprecated inner key `verb` ([#530])
-- drop support for TeX Live 2020 and 2021
+- Drop support for TeX Live 2020 and 2021
+- Remove deprecated inner key `verb` ([#530])
 
 # [v2024A] - 2024-02-16
   - fix undefined props with latest l3kernel (#22, #474)
