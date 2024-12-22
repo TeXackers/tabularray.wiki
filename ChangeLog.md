@@ -50,7 +50,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 - drop support for TeX Live 2020 and 2021
 
 # [v2024A] - 2024-02-16
-  - fix undefined props with latest l3kernel (#22, #474) 
+  - fix undefined props with latest l3kernel (#22, #474)
   - add experimental `hook` and `html` libraries (#197)
   - only run code of the same library once (#364)
   - fix incorrect `longtblr` pagebreaks before sectioning commands (#361)
