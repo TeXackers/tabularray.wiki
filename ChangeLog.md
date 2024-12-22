@@ -7,6 +7,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 
 - evaluate inner specifications with `functional` library ([#270])
 - load `tabularray` libraries in external files ([#532])
+- add `tikz` library for drawing on short or tall tables ([#552])
+- add cell nodes and table nodes with `tikz` library ([#552])
+- add `tblrtikzbefore` and `tblrtikzafter` environments ([#29])
 
 ## Changed
 
@@ -17,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 ## Removed
 
 - remove deprecated inner key `verb` ([#530])
+- drop support for TeX Live 2020 and 2021
 
 # [v2024A] - 2024-02-16
   - fix undefined props with latest l3kernel (#22, #474) 
@@ -184,9 +188,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 
   - first public release
 
+[#29]: https://github.com/lvjr/tabularray/issues/29
 [#270]: https://github.com/lvjr/tabularray/issues/270
 [#530]: https://github.com/lvjr/tabularray/issues/530
 [#532]: https://github.com/lvjr/tabularray/issues/532
+[#552]: https://github.com/lvjr/tabularray/issues/552
 
 [Unreleased]: https://github.com/lvjr/tabularray/compare/2024A...HEAD
 [v2025A]: https://github.com/lvjr/tabularray/compare/2024A...2025A
