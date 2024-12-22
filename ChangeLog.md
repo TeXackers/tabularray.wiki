@@ -215,11 +215,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 
   - first public release
 
+[#22]: https://github.com/lvjr/tabularray/issues/22
 [#29]: https://github.com/lvjr/tabularray/issues/29
+[#106]: https://github.com/lvjr/tabularray/issues/106
+[#179]: https://github.com/lvjr/tabularray/issues/179
+[#197]: https://github.com/lvjr/tabularray/issues/197
 [#270]: https://github.com/lvjr/tabularray/issues/270
+[#303]: https://github.com/lvjr/tabularray/issues/303
+[#385]: https://github.com/lvjr/tabularray/pull/385
+[#443]: https://github.com/lvjr/tabularray/pull/443
+[#445]: https://github.com/lvjr/tabularray/issues/445
+[#469]: https://github.com/lvjr/tabularray/issues/469
+[#476]: https://github.com/lvjr/tabularray/issues/476
+[#480]: https://github.com/lvjr/tabularray/issues/480
+[#491]: https://github.com/lvjr/tabularray/issues/491
+[#492]: https://github.com/lvjr/tabularray/issues/492
+[#497]: https://github.com/lvjr/tabularray/pull/497
+[#517]: https://github.com/lvjr/tabularray/pull/517
 [#530]: https://github.com/lvjr/tabularray/issues/530
 [#532]: https://github.com/lvjr/tabularray/issues/532
+[#540]: https://github.com/lvjr/tabularray/issues/540
+[#547]: https://github.com/lvjr/tabularray/issues/547
+[#549]: https://github.com/lvjr/tabularray/issues/549
 [#552]: https://github.com/lvjr/tabularray/issues/552
+[#560]: https://github.com/lvjr/tabularray/issues/560
 
 [Unreleased]: https://github.com/lvjr/tabularray/compare/2024A...HEAD
 [v2025A]: https://github.com/lvjr/tabularray/compare/2024A...2025A
