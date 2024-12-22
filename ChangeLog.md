@@ -37,7 +37,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 
 ## Fixed
 
-- Fix measuring phase of `\lTblrMeasuringBool` (#179)
+- Fix measuring phase of `\lTblrMeasuringBool` ([#179])
 - Fix expansion errors with border text ([#303])
 - Fix undeclared variables and inconsistent assignments ([#22])
 - Fix `X`-column errors from `\hfuzz=\maxdimen` setting ([#445])
