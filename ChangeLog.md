@@ -1,4 +1,4 @@
-All notable changes to this project will be documented here.
+All notable changes to this package will be documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com).
 
 # [v2025A] - 2025-04-01
