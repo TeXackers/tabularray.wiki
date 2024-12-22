@@ -1,7 +1,7 @@
 All notable changes to this project will be documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com).
 
-# 2025-04-01: Version 2025A
+# [v2025A] - 2025-04-01
 
 ## Added
 
@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 
 - remove deprecated inner key `verb` ([#530])
 
-# 2024-02-16: Version 2024A
+# [v2024A] - 2024-02-16
   - fix undefined props with latest l3kernel (#22, #474) 
   - add experimental `hook` and `html` libraries (#197)
   - only run code of the same library once (#364)
@@ -26,7 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - expand multiple macros with outer key `expand` (#77)
   - update rollback release 2021 to version 2021R
 
-# 2023-03-01: Version 2023A
+# [v2023A] - 2023-03-01
   - mark inner key `verb` as obsolete for future removal (#104, #294, #358, #370)
   - add experimental `\lTblrMeasuringBool` for measuring phase (#179)
   - allow to evaluate all functions in the table body (#254)
@@ -37,7 +37,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - extend from `X-Z` to `U-Z` for the last children (#353)
   - add new chapter "Tips and Tricks" in manual
 
-# 2022-11-01: Version 2022D
+# [v2022D] - 2022-11-01
   - add inner key `delimiter` and its `left` and `right` subkeys (#300)
   - fix wrong delimiter positions of delimited matrices in `amsmath` library (#300)
   - add `\tblrcontheadname` and `\tblrcontfootname` for `babel` translations (#167)
@@ -45,7 +45,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - add `nameref` and `zref` libraries (#256)
   - fix a mistake in storing styles of elements (#286)
 
-# 2022-07-01: Version 2022C
+# [v2022C] - 2022-07-01
 
   - fix wrong calculation of border sizes (#260)
   - avoid adding struts before and after cell text (#265)
@@ -55,7 +55,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - share `rownum` and `colnum` counters (#269, davidcarlisle/dpctex#33)
   - replace TeXSE with TopAnswersTeX in support sites
 
-# 2022-06-01: Version 2022B
+# [v2022B] - 2022-06-01
+
 **It is in Overleaf installation of [TeX Live 2022](https://www.overleaf.com/blog/tex-live-2022-now-available).**
 
   - provide `functional` library for doing functional programming in tables (#81)
@@ -67,7 +68,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - fix wrong page breaks of long tables with positive `\parskip` (#203)
   - fix missing first and last hlines in subtables (#227)
 
-# 2022-03-01: Version 2022A
+# [v2022A] - 2022-03-01
 
   - make justifying the default in table cells (#69)
   - make justifying the default in table head/foot (#174)
@@ -94,13 +95,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - update change log on wiki page of the project (#95)
   - rename `README` as `README.txt` and add `CONTRIBUTING.txt` (#178)
 
-# 2021-12-01: Version 2021Q
+# [v2021Q] - 2021-12-01
 
   - fix missing last row (#114)
   - use `\thetable` in `caption-lot` template (#126)
   - add missing `\therownum`, `\thecolnum`, `\therowcount`, `\thecolcount` (#129)
 
-# 2021-10-01: Version 2021P
+# [v2021P] - 2021-10-01
 
   - fix lost lines in some long tables in PDF readers (#88)
   - add `counter` library for manipulating LaTeX counters (#89)
@@ -112,7 +113,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - fix an error caused by `verb` option (#112)
   - update `endpos` and `expand` options in the manual (#92, #110)
 
-# 2021-09-01: Version 2021N
+# [v2021N] - 2021-09-01
 
   - add crossing and trimming options for hlines and vlines (#55)
   - add trim options for `\cmidrule` command (#41)
@@ -130,7 +131,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - fix blank page in long tables when using `\newpage` command (#39)
   - fix blank page after `\section` starts at the top of a page (#42)
 
-# 2021-08-01: Version 2021M
+# [v2021M] - 2021-08-01
 
   - expand every occurrence of the specified macro once (#18, #23)
   - provide some table commands (T-F-S/csvsimple#12)
@@ -143,7 +144,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - implement `\caption[]{text}` and `\caption*{text}` (#25)
   - implement floatable tall tables (#26)
 
-# 2021-07-01: Version 2021L
+# [v2021L] - 2021-07-01
+
 **It is in Overleaf installation of [TeX Live 2021](https://www.overleaf.com/blog/tex-live-2021-now-available).**
 
   - add full support for long tables with `longtblr` environment
@@ -164,7 +166,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - fix problem with `\relax` after `\\` or `\hline` (#20)
   - update the manual and add three chapters
 
-# 2021-06-05: Version 2021K
+# [v2021K] - 2021-06-05
 
   - make it run much faster by using less property lists
   - fix child selectors with more than nine childs
@@ -172,13 +174,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
   - add `fg` and `font` options
   - include old version as `tabularray-2021.sty`
 
-# 2021-05-25: Version 2021J
+# [v2021J] - 2021-05-25
 
   - compatible with TeX Live 2020
   - document `\SetTblrTracing` command
   - avoid "need 0.0pt more!" warnings
 
-# 2021-05-13: Version 2021H
+# [v2021H] - 2021-05-13
 
   - first public release
 
