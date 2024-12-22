@@ -189,6 +189,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 [#532]: https://github.com/lvjr/tabularray/issues/532
 
 [Unreleased]: https://github.com/lvjr/tabularray/compare/2024A...HEAD
+[v2025A]: https://github.com/lvjr/tabularray/compare/2024A...2025A
 [v2024A]: https://github.com/lvjr/tabularray/compare/2023A...2024A
 [v2023A]: https://github.com/lvjr/tabularray/compare/2022D...2023A
 [v2022D]: https://github.com/lvjr/tabularray/compare/2022C...2022D
@@ -202,3 +203,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com).
 [v2021L]: https://github.com/lvjr/tabularray/compare/2021K...2021L
 [v2021K]: https://github.com/lvjr/tabularray/compare/2021J...2021K
 [v2021J]: https://github.com/lvjr/tabularray/compare/2021H...2021J
+[v2021H]: https://github.com/lvjr/tabularray/compare/2021G...2021H
