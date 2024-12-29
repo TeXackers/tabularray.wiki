@@ -35,8 +35,8 @@ This variable is always available throughout the whole typesetting process of ta
 
 These variables are updated by default before building every cell:
 
-* `\lTblrCellRowSpanTl`: how many rows are spanned by current cell.
-* `\lTblrCellColSpanTl`: how many columns are spanned by current cell.
+* `\lTblrCellRowSpanInt`: how many rows are spanned by current cell.
+* `\lTblrCellColSpanInt`: how many columns are spanned by current cell.
 * `\lTblrCellOmittedBool`: if current cell is spanned by another cell.
 * `\lTblrCellBackgroundTl`: background color of current cell.
 
