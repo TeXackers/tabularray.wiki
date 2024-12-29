@@ -43,16 +43,16 @@ These variables are updated by default before building every cell:
 These variables are updated by `html` library before building every cell (you need to write `\UseTblrLibrary{html}` first):
 
 * `\lTblrCellAboveBorderStyleTl`
-* `\lTblrCellAboveBorderWidthTl`
+* `\lTblrCellAboveBorderWidthDim`
 * `\lTblrCellAboveBorderColorTl`
 * `\lTblrCellBelowBorderStyleTl`
-* `\lTblrCellBelowBorderWidthTl`
+* `\lTblrCellBelowBorderWidthDim`
 * `\lTblrCellBelowBorderColorTl`
 * `\lTblrCellLeftBorderStyleTl`
-* `\lTblrCellLeftBorderWidthTl`
+* `\lTblrCellLeftBorderWidthDim`
 * `\lTblrCellLeftBorderColorTl`
 * `\lTblrCellRightBorderStyleTl`
-* `\lTblrCellRightBorderWidthTl`
+* `\lTblrCellRightBorderWidthDim`
 * `\lTblrCellRihgtBorderColorTl`
 
 In the above variables, `BorderStyle`, `BorderWidth`, `BorderColor` are similar to `border-style`, `border-width`, `border-color` in `HTML/CSS`, respectively. `BorderStyle` and `BorderColor` are empty by default.
