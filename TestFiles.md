@@ -29,8 +29,10 @@
 | Test file   | What it tests |
 | :---        | :---          |
 | `extra-001` | `expand` outer option |
-| `extra-002` | `odd`/`even` selectors and `U-Z` indexes |
+| `extra-002` | `odd`/`even`/`every` selectors and `U-Z` indexes (#576) |
 | `extra-003` | mix child selectors with child indexes (#577) |
+| `extra-004` | indexers and selectors for child tuples (#381) |
+| `extra-005` | ids and classes in `\SetChild` command (#381) |
 
 # Test files for hlines and vlines
 
@@ -66,6 +68,8 @@
 | `library-018` | `tikz` library for corner nodes (#29) |
 | `library-019` | load libraries in external files (#532) |
 | `library-020` | `functional` library: evaluate inner specs (#106, #270) |
+| `library-021` | `tikz` library: onepage long table (#29) |
+| `library-022` | `tikz`: multipage table and `\ExpTblrChildClass` (#29, #381) |
 
 # Test files for long tables
 
@@ -81,6 +85,7 @@
 | `long-008` | long tables and first and last hlines in subtables |
 | `long-009` | long tables and positive `\parskip` |
 | `long-010` | long tables and `label=none` option |
+| `long-011` | forbid page breaks inside multirow cells (#442) |
 
 # Test files for rows and columns
 
@@ -110,4 +115,3 @@
 | `table-012` | `tabularray` in `align` environment |
 | `table-013` | `\SetTblrInner` and `\SetTblrOuter` commands |
 | `table-014` | throw errors for unknown inner/outer key names (#574) |
-
